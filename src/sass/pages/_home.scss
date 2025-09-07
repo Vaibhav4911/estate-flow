@@ -1,0 +1,49 @@
+.home {
+  .grid_container {
+    display: grid;
+
+    grid-template-areas: 'left left left right';
+    padding: 10px;
+    column-gap: 30px;
+  }
+
+  .grid_container > div {
+    background-color: rgba(255, 255, 255, 0.8);
+    text-align: center;
+    padding: 20px 0;
+    font-size: 25px;
+    height: 50vh;
+  }
+
+  &__form {
+    margin-top: 4rem;
+    margin-bottom: 6rem;
+  }
+
+  &__listings {
+    margin-bottom: 4rem;
+  }
+
+  &__pagination {
+    margin-bottom: 6rem;
+  }
+
+  .section_one {
+    grid-area: left;
+    padding: 10px;
+    height: 100%;
+  }
+  .section_two {
+    grid-area: right;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .card___classname {
+    width: 30px;
+  }
+}
+
+.card___classname {
+  width: 30px;
+}
